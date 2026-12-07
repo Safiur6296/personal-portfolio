@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 760" role="img" aria-label="Susanta Gorai profile placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#18243A"/>
+      <stop offset="1" stop-color="#080B12"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00D4FF"/>
+      <stop offset="1" stop-color="#7865FF"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="760" rx="38" fill="url(#bg)"/>
+  <circle cx="300" cy="270" r="118" fill="#101725" stroke="url(#accent)" stroke-width="8"/>
+  <circle cx="300" cy="245" r="72" fill="#9BA7B7" opacity=".72"/>
+  <path d="M140 610c18-118 83-178 160-178s142 60 160 178" fill="#9BA7B7" opacity=".72"/>
+  <text x="300" y="690" text-anchor="middle" fill="#F5F7FA" font-family="Arial, sans-serif" font-size="38" font-weight="700">SUSANTA GORAI</text>
+  <text x="300" y="725" text-anchor="middle" fill="#00D4FF" font-family="Arial, sans-serif" font-size="18" letter-spacing="4">DATA ENGINEER</text>
+</svg>

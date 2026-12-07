@@ -1,0 +1,29 @@
+1:"/_next/static/chunks/3kd0gwfm-w7nu.js"
+2:"LoadingBoundaryProvider"
+3:I[39756,["$1"],"$2"]
+4:"$Sreact.fragment"
+5:I[39756,["$1"],"default"]
+6:I[37457,["$1"],"default"]
+7:"/_next/static/chunks/2-ue40fbvxqhl.js"
+8:I[22016,["$1","$7"],""]
+f:I[97367,["$1"],"OutletBoundary"]
+10:"$Sreact.suspense"
+13:"ViewportBoundary"
+14:I[97367,["$1"],"$13"]
+15:"MetadataBoundary"
+16:I[97367,["$1"],"$15"]
+:HL["/_next/static/chunks/0cuyyjyar5s5k.css","style"]
+a:X
+d:X
+d:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$4","c",{"children":[["$","main",null,{"style":{"minHeight":"100vh","display":"grid","placeItems":"center","textAlign":"center","background":"#080B12","color":"#F5F7FA"},"children":["$","div",null,{"children":[["$","p",null,{"style":{"color":"#00D4FF"},"children":"404 / Signal Lost"}],["$","h1",null,{"style":{"fontSize":"64px","margin":"12px 0"},"children":"Not found"}],["$","$L8",null,{"href":"/","style":{"color":"#00D4FF"},"children":"Return to portfolio"}]]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/2-ue40fbvxqhl.js","async":true}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":"$@12","v":null,"s":"$a"}}]]
+b:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$4","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@c","v":"$d","s":"$a"},"c":"$Qe"}]]
+0:{"t":{"t":{"s":"","h":84,"d":{"r":["$","$L3",null,{"loading":[["$","div","l",{"style":{"minHeight":"100vh","display":"grid","placeItems":"center","background":"#080B12","color":"#00D4FF"},"children":"Loading portfolio…"}],[],null],"children":["$","$4","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0cuyyjyar5s5k.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3kd0gwfm-w7nu.js","async":true}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":["$","body",null,{"suppressHydrationWarning":true,"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","main",null,{"style":{"minHeight":"100vh","display":"grid","placeItems":"center","textAlign":"center","background":"#080B12","color":"#F5F7FA"},"children":["$","div",null,{"children":[["$","p",null,{"style":{"color":"#00D4FF"},"children":"404 / Signal Lost"}],["$","h1",null,{"style":{"fontSize":"64px","margin":"12px 0"},"children":"Not found"}],["$","$L8",null,{"href":"/","style":{"color":"#00D4FF"},"children":"Return to portfolio"}]]}]}],[]]}]}]}]]}]}],"p":"$@9","v":null,"s":"$a"},"c":"$Qb"},"h":{"r":["$","$4","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L14",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#080B12"}]]}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Susanta Gorai | Data Engineer"}],["$","meta","1",{"name":"description","content":"Data Engineer, MERN Stack Developer, and Java Programmer building scalable data solutions and digital products."}],["$","meta","2",{"name":"keywords","content":"Susanta Gorai,Data Engineer,Python,SQL,Azure,MERN Stack,Java"}],["$","meta","3",{"property":"og:title","content":"Susanta Gorai | Data Engineer"}],["$","meta","4",{"property":"og:description","content":"Engineering Data. Building Digital Experiences."}],["$","meta","5",{"property":"og:type","content":"website"}],["$","meta","6",{"name":"twitter:card","content":"summary"}],["$","meta","7",{"name":"twitter:title","content":"Susanta Gorai | Data Engineer"}],["$","meta","8",{"name":"twitter:description","content":"Engineering Data. Building Digital Experiences."}]]}]}],null]}],null]}],"p":"$@17","v":null,"s":"$a"}},"u":"$@18","b":"_LnvJ-dFuJtqYV8fGtcPi"}
+11:null
+a:300
+18:true
+a:C
+c:"$undefined"
+9:"$undefined"
+17:"$undefined"
+12:"$undefined"

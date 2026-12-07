@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///Users/susanta/Desktop/new_portfolio/src/app/loading.tsx"],"sourcesContent":["export default function Loading() {\n  return (\n    <div style={{ minHeight: '100vh', display: 'grid', placeItems: 'center', background: '#080B12', color: '#00D4FF' }}>\n      Loading portfolio…\n    </div>\n  )\n}\n"],"names":["Loading","style","minHeight","display","placeItems","background","color"],"mappings":";;;;;;AAAe,SAASA;IACtB,qBACE,8OAAC;QAAIC,OAAO;YAAEC,WAAW;YAASC,SAAS;YAAQC,YAAY;YAAUC,YAAY;YAAWC,OAAO;QAAU;kBAAG;;;;;;AAIxH"}}]
+}
