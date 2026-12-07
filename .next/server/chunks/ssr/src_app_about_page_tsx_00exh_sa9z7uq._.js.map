@@ -1,9 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/about/page.tsx"],"sourcesContent":["import { redirect } from 'next/navigation'\nexport default function Page() { redirect('/#about') }\n"],"names":["Page"],"mappings":"AAAA,EAAA,CAAA,CAAA,OAAA,IAAA,EAAA,EAAA,CAAA,CAAA,wBACe,SAASA,EAAS,CAAA,EAAA,EAAA,QAAQ,EAAC,UAAW"}},
-    {"offset": {"line": 0, "column": 124}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
-    {"offset": {"line": 0, "column": 131}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
-    {"offset": {"line": 0, "column": 159}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
-}

@@ -1,9 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 0, "column": 38}, "map": {"version":3,"sources":["../../../../src/app/loading.tsx"],"sourcesContent":["export default function Loading() {\n  return (\n    <div style={{ minHeight: '100vh', display: 'grid', placeItems: 'center', background: '#080B12', color: '#00D4FF' }}>\n      Loading portfolio…\n    </div>\n  )\n}\n"],"names":["Loading","style","minHeight","display","placeItems","background","color"],"mappings":"iCAAe,SAASA,EACtB,MACE,CAAA,EAAA,EAAA,GAAA,EAAC,MAAA,CAAIC,MAAO,CAAEC,UAAW,QAASC,QAAS,OAAQC,WAAY,SAAUC,WAAY,UAAWC,MAAO,SAAU,WAAG,sBAIxH"}},
-    {"offset": {"line": 0, "column": 238}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
-    {"offset": {"line": 0, "column": 245}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
-    {"offset": {"line": 0, "column": 272}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
-}

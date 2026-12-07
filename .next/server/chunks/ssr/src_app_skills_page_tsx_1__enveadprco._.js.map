@@ -1,9 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/skills/page.tsx"],"sourcesContent":["import { redirect } from 'next/navigation'\nexport default function Page() { redirect('/#expertise') }\n"],"names":["Page"],"mappings":"AAAA,EAAA,CAAA,CAAA,OAAA,IAAA,EAAA,EAAA,CAAA,CAAA,wBACe,SAASA,EAAS,CAAA,EAAA,EAAA,QAAQ,EAAC,cAAe"}},
-    {"offset": {"line": 0, "column": 128}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
-    {"offset": {"line": 0, "column": 135}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
-    {"offset": {"line": 0, "column": 163}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
-}
